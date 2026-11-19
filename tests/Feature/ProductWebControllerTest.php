@@ -162,6 +162,15 @@ it('updates a product and shows a success message', function () {
     ]);
 });
 
+it('renders the product edit form with the update route as its action', function () {
+    $product = Product::factory()->create();
+
+    $this->get(route('produk.edit', $product))
+        ->assertOk()
+        ->assertSee('action="'.route('produk.update', $product).'"', false)
+        ->assertSee('name="_method" value="PUT"', false);
+});
+
 it('deletes a product and shows a success message', function () {
     $product = Product::factory()->create();
 
