@@ -33,7 +33,7 @@
             <p>Nama, kategori, harga, dan jumlah stok produk saat ini.</p>
         </div>
 
-        <form action="{{ route('produk.update', $product) }}" method="POST">
+        <form acotin="{{ route('produk.update', $product) }}" method="POST">
             @csrf
             @method('PUT')
 
